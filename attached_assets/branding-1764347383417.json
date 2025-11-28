@@ -1,0 +1,109 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "Inter",
+      "role": "body"
+    },
+    {
+      "family": "Geist Mono",
+      "role": "monospace"
+    },
+    {
+      "family": "Emilio Light",
+      "role": "body"
+    },
+    {
+      "family": "Giga Sans Display Trial 400",
+      "role": "display"
+    }
+  ],
+  "colors": {
+    "primary": "#0000EE",
+    "accent": "#0000EE",
+    "background": "#000000",
+    "textPrimary": "#000000",
+    "link": "#0000EE"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Inter",
+      "heading": "Giga Sans Display Trial 400"
+    },
+    "fontStacks": {
+      "heading": [
+        "Emilio Light",
+        "sans-serif"
+      ],
+      "body": [
+        "sans-serif"
+      ],
+      "paragraph": [
+        "Geist Mono",
+        "monospace"
+      ]
+    },
+    "fontSizes": {
+      "h1": "24.1807px",
+      "h2": "16px",
+      "body": "11px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "0px"
+  },
+  "components": {
+    "input": {
+      "borderColor": "#CCCCCC",
+      "borderRadius": "0px"
+    },
+    "buttonPrimary": {
+      "background": "#0D0D0D",
+      "textColor": "#0000EE",
+      "borderRadius": "1000px",
+      "shadow": "none"
+    },
+    "buttonSecondary": {
+      "background": "#FFFFFF",
+      "textColor": "#0000EE",
+      "borderRadius": "1000px",
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "File saved at: attached_assets/logo.png",
+    "favicon": "File saved at: attached_assets/favicon.svg",
+    "ogImage": "File saved at: attached_assets/ogImage.png"
+  },
+  "__framework_hints": [
+    "Framer e26a126"
+  ],
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": 0,
+      "text": "Explore Voice Experience",
+      "reasoning": "Button #0 has vibrant blue text on a dark background, which aligns with the brand's primary color. It also has action-oriented text 'Explore Voice Experience', making it the primary CTA."
+    },
+    "secondary": {
+      "index": 5,
+      "text": "Talk to us",
+      "reasoning": "Button #5 has a white background, which is distinctly different from the primary button's dark background. It has less prominent action-oriented text 'Talk to us', making it suitable as the secondary button."
+    },
+    "confidence": 0.9
+  },
+  "personality": {
+    "tone": "modern",
+    "energy": "medium",
+    "targetAudience": "tech-savvy individuals and businesses interested in AI solutions."
+  },
+  "designSystem": {
+    "framework": "custom",
+    "componentLibrary": null
+  },
+  "confidence": {
+    "buttons": 0.9,
+    "colors": 0.95,
+    "overall": 0.925
+  }
+}

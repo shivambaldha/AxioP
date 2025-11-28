@@ -1,0 +1,284 @@
+Product Overview: Axio Text-to-SQL
+https://x.com/i/status/1987137966926667961	Our UI looks like this
+https://x.com/i/status/1991445644507246854	Demo Intro Video
+1. Product Description
+Axio Text-to-SQL is an AI-powered interface that allows users to ask questions about their database in natural language and automatically receive accurate SQL queries along with results in table or chart formats.
+ It works like a conversational assistant similar to a chat interface where users simply type their question, and the system handles everything else.
+2. Problem It Solves
+Axio Text-to-SQL eliminates the common challenges faced by businesses when working with data:
+Teams often rely on developers or data analysts to write SQL.
+
+
+Non-technical users struggle to extract insights directly from databases.
+
+
+Writing correct and optimized SQL can be time-consuming and error-prone.
+
+
+Business insights get delayed due to long reporting cycles.
+
+
+Axio solves this by enabling anyone—technical or non-technical—to query data instantly using natural language.
+
+3. How It Helps Businesses & Agencies
+Any business or agency that works with data can benefit:
+Faster Decision Making:
+ Business teams get instant answers without waiting for analysts.
+
+
+Reduces Engineering Load:
+ Developers no longer need to write repetitive queries.
+
+
+Improves Data Accessibility:
+ Anyone can access data insights with simple English questions.
+
+
+Supports Multiple Data Sources:
+ Works with different databases, enabling unified analysis.
+
+
+Enhances Productivity:
+ Automatic charts and tables speed up reporting and presentations.
+
+
+Whether it's finance, sales, marketing, operations, or government agencies—Axio Text-to-SQL makes data analysis simpler, faster, and more accessible
+
+4. Key Features (Brief)
+Natural Language to SQL
+ Ask questions in plain English and get accurate SQL queries instantly.
+
+
+Automatic Query Execution
+ System validates and runs generated SQL on the connected database.
+
+
+Context & Memory Awareness
+ Uses past queries and conversation context for more accurate responses.
+
+
+Multi-Database Support
+ Connect and query multiple databases and tables seamlessly.
+
+
+Data Feasibility Check
+ Ensures the question can be answered with available data before generating SQL.
+
+
+Result Visualization
+ Returns results as tables and auto-generated charts (e.g., bar charts).
+
+
+Scalable Architecture
+ Works efficiently with large datasets and multiple data sources.
+
+
+User-Friendly Chat Interface
+ Simple UI similar to GPT-style chat for easy interaction.
+
+
+
+Product Overview: Ai-SDR
+ai-sdr.info  product link
+1. Product Description
+Ai-SDR (AI-Sales Development Representative) is an all-in-one lead generation and sales automation platform designed to help businesses find high-quality prospects, manage campaigns, and automate outreach.
+ It acts like a virtual SDR, handling everything from discovering targeted leads to generating personalized emails—saving time, effort, and resources.
+Once a user logs in, Ai-SDR provides a powerful dashboard showing total leads, campaigns, engagement levels, and daily/monthly activity insights. Users can create campaigns, generate leads with advanced filters, analyze companies, and send personalized outreach directly from the platform.
+
+2. Problem It Solves
+Most companies struggle with:
+Finding the right leads
+
+
+Personalizing outreach at scale
+
+
+Managing manual workflows
+
+
+Switching between multiple tools (CRM, email, lead finder, research tools)
+
+
+Ai-SDR solves these issues by combining all essential SDR tasks into one platform:
+Automates lead discovery with smart filtering
+
+
+Eliminates manual research by generating company insights automatically
+
+
+Removes repetitive email writing with AI-powered personalized emails
+
+
+Centralizes everything—no need to open multiple apps
+
+
+This reduces operational costs, improves team productivity, and increases lead conversion rates.
+3. How It Helps Agencies & Businesses
+Ai-SDR enables agencies, startups, and sales teams to:
+Generate targeted leads for any niche or geography
+
+
+Build multiple campaigns simultaneously
+
+
+Send personalized emails at scale
+
+
+Track engagement and lead status in real-time
+
+
+Automate repetitive SDR tasks to boost efficiency
+
+
+Reduce dependence on expensive tools and manual labor
+
+
+Marketing agencies can use it for client lead generation.
+ Sales teams can use it to automate outreach.
+ Founders can use it to generate their first set of customers quickly.
+4. Key Features (Brief)
+✓ Smart Lead Generation (CXO Finder)
+Multiple filters: company size, revenue, location, technology, role, seniority, etc.
+
+
+Generates accurate, targeted leads within seconds.
+
+
+✓ Campaign Management
+Create campaigns with custom names and niches.
+
+
+Track leads, monthly activity, and engagement inside each campaign.
+
+
+✓ Lead Research & Insights
+Auto-generated company insights: foundation year, revenue, address, social links, and more.
+
+
+Get phone numbers, LinkedIn, and Twitter profiles for direct outreach.
+
+
+✓ AI-Generated Email Outreach
+Auto-written emails based on a person's role (CEO, CTO, Founder, etc.).
+
+
+Edit and send directly from Ai-SDR—no need to open your email inbox.
+
+
+✓ Lead Status Tracking
+Mark leads as engaging, closed, connected, etc.
+
+
+Keep your pipeline organized inside one system.
+
+
+✓ Mailbox Integration
+Connect your email using app passwords.
+
+
+Ai-SDR sends emails on your behalf through your own mailbox.
+
+
+✓ Support & Billing
+Simple, affordable pricing.
+
+
+Raise tickets, track queries, and access documentation anytime.
+
+Axio Parser  Product Overview
+invoice.vectorai.in product link
+
+Say Axio Parser instead of the Invoice Parser
+1. Product Description
+Axio Parser is an AI-powered invoice parsing system designed to extract structured information from unstructured invoice documents. It supports PDF, PNG, and JPEG formats and can output data in CSV or JSON for seamless integration with internal business systems.
+Users can upload multiple invoices at once, and the system automatically parses key fields such as invoice number, date, total amount, tax details (CGST/SGST), item descriptions, and more.
+ Axio Parser includes two processing modes:
+With Purchase Order (PO)
+
+
+Without Purchase Order
+
+
+Additionally, an Admin Dashboard provides full control over prompts, users, and file management.
+
+2. Problem It Solves
+Many businesses receive invoices in inconsistent formats, making manual data extraction slow, error-prone, and difficult to scale.
+ Axio Parser solves this by:
+Extracting structured data instantly from any invoice format
+
+
+Reducing manual data entry
+
+
+Improving accuracy and efficiency
+
+
+Providing a reusable framework where prompts can be customized without changing the backend code
+
+3. How It Helps Businesses and Agencies
+Axio Parser can significantly optimize operations for:
+Accounting firms
+
+
+E-commerce businesses
+
+
+Procurement and logistics companies
+
+
+Finance and auditing teams
+
+
+Agencies handling bulk invoice processing
+
+
+By using Axio Parser, organizations can:
+Reduce processing time from hours to minutes
+
+
+Eliminate repetitive manual entry
+
+
+Improve financial accuracy
+
+
+Standardize invoice data across vendors
+
+
+Scale operations without increasing the workforce
+
+4. Key Features
+Multi-format file support: PDF, PNG, JPEG
+
+
+Bulk uploading of multiple invoices
+
+
+Two parsing modes: With PO / Without PO
+
+
+Admin Panel:
+
+
+Prompt Management (create, edit, switch prompts)
+
+
+User Management (create/delete users)
+
+
+File Upload dashboard
+
+
+Automatic retry mechanism for robust extraction
+
+
+Structured export: CSV or JSON
+
+
+
+
+
+Axio Insight: Product Overview
+
+Here is all the info - https://axiometryai.medium.com/axio-insight-just-gave-you-the-shovel-515c8e873747	
+Product demo - https://bank-smart.lovable.app/	
